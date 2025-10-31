@@ -1,0 +1,78 @@
+==============================
+THE COCKTAIL CREW SHOPPING ASSISTANT
+==============================
+
+This file explains exactly how to deploy and embed your AI Shopping List Assistant
+on your website. No coding experience required.
+
+-----------------------------------
+STEP 1 – Create a free Vercel account
+-----------------------------------
+1. Go to https://vercel.com/signup
+2. Sign up using your Google or GitHub account (takes about 60 seconds).
+
+-----------------------------------
+STEP 2 – Upload this folder
+-----------------------------------
+1. After logging into Vercel, click the “+ New Project” button.
+2. Choose “Import...” then “Upload.”
+3. Upload your entire folder called “cocktail-crew-shopping-assistant.”
+4. Once uploaded, Vercel will show a page asking about Environment Variables.
+
+-----------------------------------
+STEP 3 – Add your OpenAI key
+-----------------------------------
+1. Go to https://platform.openai.com/account/api-keys
+2. Click “Create new secret key.”
+3. Copy that key (it starts with sk-).
+4. Back in Vercel, click “Add Environment Variable” and enter:
+
+   NAME: OPENAI_API_KEY
+   VALUE: paste your key here
+
+5. Click “Deploy.”
+
+-----------------------------------
+STEP 4 – Get your public URL
+-----------------------------------
+Vercel will give you a live link that looks like:
+https://cocktail-crew-ai.vercel.app
+
+Copy that link.
+
+-----------------------------------
+STEP 5 – Add it to your GoDaddy site
+-----------------------------------
+1. Log into GoDaddy and open your website editor.
+2. Go to the page where you want the assistant to appear.
+3. Add a new section → choose “HTML” or “Custom Code.”
+4. Paste the following code:
+
+   <div style="max-width:700px;margin:auto;">
+     <iframe src="https://YOUR-VERCEL-LINK-HERE"
+             width="100%" height="700"
+             style="border:none;border-radius:12px;"></iframe>
+   </div>
+
+5. Replace YOUR-VERCEL-LINK-HERE with your actual Vercel link.
+
+6. Publish your GoDaddy site.
+
+-----------------------------------
+STEP 6 – Test it!
+-----------------------------------
+Visit your website and you’ll see the Cocktail Crew Shopping Assistant.
+Try typing: “We’re hosting a birthday for 25 people with margaritas and espresso martinis.”
+
+The AI will reply with a complete, categorized shopping list.
+When it finishes, a “Download PDF” button will appear below the final message.
+
+-----------------------------------
+BONUS TIP
+-----------------------------------
+If you ever want to update the assistant (change logo, colors, etc.):
+1. Open the file (like index.html) in Notepad or TextEdit.
+2. Make your changes and save.
+3. Go back to Vercel → New Project → Upload again.
+
+That’s it. You’re done.
